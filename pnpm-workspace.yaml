@@ -34,7 +34,14 @@ overrides:
   "undici@7": "7.29.0"
   "yaml@1": "1.10.3"
 
+# pnpm 12 fails the install on unreviewed build scripts, so each one needs an
+# explicit decision. None are required for this repo.
 allowBuilds:
+  # postinstall only verifies that the platform-specific binary was installed.
   "@biomejs/biome": false
+  # postinstall only swaps the JS shim for the native binary (a startup-speed
+  # optimization); esbuild works without it.
   esbuild: false
-  ttf2woff2: true
+  # install tries to compile a native addon, but ttf2woff2 falls back to its
+  # bundled WASM build, so the icons pipeline works without it.
+  ttf2woff2: false
