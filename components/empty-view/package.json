@@ -29,7 +29,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@axiscommunications/fluent-hooks": "workspace: *",
+    "@axiscommunications/fluent-hooks": "workspace:*",
     "@axiscommunications/fluent-illustrations": "workspace:*"
   },
   "devDependencies": {
