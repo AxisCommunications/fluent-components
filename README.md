@@ -63,7 +63,7 @@ The React packages are based on the `@fluentui/react-*` **v9** packages.
 
 ## Contributing
 
-Make sure you have node and pnpm installed.
+Make sure you have Node 26 and pnpm 12 installed.
 
 1. Clone this repository
 
