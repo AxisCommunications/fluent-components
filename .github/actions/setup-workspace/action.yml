@@ -4,14 +4,14 @@ description: Setup Node.js and install dependencies
 runs:
   using: composite
   steps:
+    - name: Setup pnpm
+      uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+
     - name: Setup Node.js
       uses: actions/setup-node@v4
       with:
-        node-version: 22
+        node-version: 26
 
     - name: Install dependencies
       shell: bash
-      run: |
-        corepack enable
-        corepack prepare --activate
-        pnpm install --frozen-lockfile
+      run: pnpm install --frozen-lockfile
