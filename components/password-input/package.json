@@ -26,12 +26,12 @@
     "lint": "tsc --noEmit && biome check"
   },
   "devDependencies": {
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "esbuild": "^0.28.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "peerDependencies": {
     "@fluentui/react-components": "^9.74.4",

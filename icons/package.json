@@ -44,14 +44,14 @@
   "devDependencies": {
     "@svgr/core": "^8.1.0",
     "@types/node": "^25.5.2",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.4",
     "esbuild": "^0.28.2",
     "icon-font-generator": "^2.1.11",
     "react": "^19.3.1",
     "replace": "^1.2.2",
     "svgo": "4.1.0",
-    "typescript": "^7.0.2",
-    "yargs": "^18.2.0"
+    "typescript": "^7.1.2",
+    "yargs": "^18.2.1"
   },
   "peerDependencies": {
     "react": ">=16.14.0 <20.0.0"
